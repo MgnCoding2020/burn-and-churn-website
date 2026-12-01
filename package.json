@@ -25,9 +25,9 @@
     "images": "node scripts/optimize-images.mjs"
   },
   "dependencies": {
-    "hono": "4.13.16",
-    "oauth4webapi": "3.8.8",
-    "stripe": "23.1.0",
+    "hono": "4.13.21",
+    "oauth4webapi": "3.8.9",
+    "stripe": "23.2.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
