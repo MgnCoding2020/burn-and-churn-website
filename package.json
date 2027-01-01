@@ -33,17 +33,17 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@astrojs/cloudflare": "14.4.4",
-    "@axe-core/playwright": "4.14.0",
-    "@playwright/test": "1.64.1",
-    "astro": "7.4.5",
-    "eslint": "10.14.0",
-    "eslint-plugin-astro": "3.2.1",
-    "prettier": "3.9.10",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "astro": "7.5.3",
+    "eslint": "10.17.0",
+    "eslint-plugin-astro": "3.2.3",
+    "prettier": "3.10.3",
     "prettier-plugin-astro": "1.1.2",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.1",
+    "typescript-eslint": "8.77.0",
     "vitest": "4.1.12",
-    "wrangler": "4.156.2"
+    "wrangler": "4.177.0"
   },
   "overrides": {
     "minimatch": "11.0.1"
